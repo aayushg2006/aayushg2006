@@ -93,7 +93,6 @@ AI & Data Science student at **Thakur College of Engineering and Technology (TCE
     <img alt="contribution graph snake animation" src="https://raw.githubusercontent.com/aayushg2006/aayushg2006/output/github-contribution-grid-snake.svg" width="100%" />
   </picture>
 </p>
-
 <br/>
 
 ## Contribution Stats
@@ -110,7 +109,6 @@ AI & Data Science student at **Thakur College of Engineering and Technology (TCE
   <img src="./profile/stats.svg" alt="GitHub stats" height="165" />
   <img src="./profile/top-langs.svg" alt="Most used programming languages" height="165" />
 </p>
-
 <br/>
 
 ## Current Focus
